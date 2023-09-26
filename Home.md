@@ -30,7 +30,8 @@ _Find details on Slack for accessing our Zoom meetings._
 ## Student Repos:  
 [Julien](https://github.com/JulienMSX/Insandouts_Julien)  
 [Rodrigo](https://github.com/bluemi39/InsAndOuts_Rodrigo)   
-[Sen](https://github.com/sendemina/InsAndOuts_Sen)
+[Sen](https://github.com/sendemina/InsAndOuts_Sen)    
+[Stephany](https://github.com/sip227/InsAndOuts_StephanyPena)
 
    
  
