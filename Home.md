@@ -24,7 +24,8 @@ _Find details on Slack for accessing our Zoom meetings._
 [Week 3 (9.13)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Fall2023/wiki/Week-3-(9.13))     
 [Week 4 (9.20)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Fall2023/wiki/Week-4-(9.20))     
 [Week 5 (9.27)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Fall2023/wiki/Week-5-(9.27))    
-[Midterm Project](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Fall2023/wiki/Midterm-Project) 
+[Midterm Project](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Fall2023/wiki/Midterm-Project)     
+[Extra Credit OOP](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Fall2023/wiki/Extra-Credit-OOP-(10.11)) 
  
 
   
