@@ -234,7 +234,7 @@ TECHNIQUE
 * Review - reading serial data   
 * Sensor research + rapid prototyping   
    
-**WEEK 11: W 11/8**   
+**WEEK 11: W 11/8 (IN PERSON)**   
 TOPIC   
 * Moving and Making Noise: Analog Output with Motors, Tone, and More  
 * Controlling Actuators with Processing  
